@@ -1,0 +1,35 @@
+.slider {
+    width: auto;
+    height: 950px;
+   
+    overflow: hidden;
+    background: url(sumo/C.jpg) no-repeat center / cover; 
+}
+
+.slider .slide-track {
+    display: flex;
+    animation: scroll 20s linear infinite;
+    -webkit-animation: scroll 20s linear infinite;
+    width: calc(400px * 18);
+}
+
+.slider .slide {
+    width: 200px;
+    margin: auto 50px; 
+
+}
+
+.slider .slide img {
+    width: 110%;
+}
+
+@keyframes scroll {
+    0% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    100% {
+        -webkit-transform: translateX(calc(-200px * 7));
+        transform: translateX(calc(-200px * 7));
+    }
+}
